@@ -21,7 +21,7 @@ services:
       context: ./simple-crud-api
       labels:
         org.opencontainers.image.source: https://github.com/PabloCaballero78/simple-crud-java-spring-react
-    image: ghcr.io/pablocaballero78/java-spring-react-crud-backend:latest
+    image: ghcr.io/pablocaballero78/simple-crud-java-backend:latest
     restart: unless-stopped
     depends_on:
       db:
@@ -41,7 +41,7 @@ services:
         org.opencontainers.image.source: https://github.com/PabloCaballero78/simple-crud-java-spring-react
       args:
         REACT_APP_API_URL: http://localhost:8080
-    image: ghcr.io/pablocaballero78/java-spring-react-crud-frontend:latest
+    image: ghcr.io/pablocaballero78/simple-crud-java-frontend:latest
     restart: unless-stopped
     depends_on:
       - backend

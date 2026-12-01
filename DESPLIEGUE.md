@@ -21,8 +21,8 @@ docker compose down        # detener
 El pipeline publica las imágenes en GitHub Container Registry. Se pueden descargar desde cualquier PC con internet:
 
 ```bash
-docker pull ghcr.io/pablocaballero78/java-spring-react-crud-backend:latest
-docker pull ghcr.io/pablocaballero78/java-spring-react-crud-frontend:latest
+docker pull ghcr.io/pablocaballero78/simple-crud-java-backend:latest
+docker pull ghcr.io/pablocaballero78/simple-crud-java-frontend:latest
 ```
 
 Para levantar todo usando las imágenes publicadas (sin compilar nada):
